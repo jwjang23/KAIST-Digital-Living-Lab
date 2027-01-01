@@ -1,4 +1,4 @@
-# KAIST Digital Living Lab
+# <img src="logo.png" width="38" alt=""> KAIST Digital Living Lab
 
 KAIST 대전 본원을 3D로 옮겨 캠퍼스를 둘러보고, 보행과 도시 환경을 연구하는 디지털 트윈입니다.
 
