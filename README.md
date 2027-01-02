@@ -10,7 +10,7 @@ KAIST 대전 본원을 3D로 옮겨 캠퍼스를 둘러보고, 보행과 도시 
 - **[캠퍼스 맵](https://jwjang23.github.io/KAIST-UDL_DigitalLivingLab_2026/map/)**: 건물과 시설 찾기, 도보 길찾기
 - **연구자 환경**: 실내외 공간과 보행 분석 (등록된 연구자만)
 
-**만든 사람**: Jungwoo Jang (기획, 현장 촬영, 3D 모델링, 웹 개발), Jiwon Kim (공동 작업)
+**만든 사람**: Jungwoo Jang, Jiwon Kim
 
 **기술**: TypeScript, React, Babylon.js, Three.js, Python, Blender
 
@@ -30,7 +30,7 @@ A digital twin of the KAIST main campus in Daejeon, Korea, for exploring the cam
 - **[Campus Map](https://jwjang23.github.io/KAIST-UDL_DigitalLivingLab_2026/map/)**: find buildings and facilities, and get walking directions
 - **Research environment**: indoor and outdoor spaces and walking analysis (registered researchers only)
 
-**Made by**: Jungwoo Jang (planning, field photography, 3D modelling, web development), Jiwon Kim (collaboration)
+**Made by**: Jungwoo Jang, Jiwon Kim
 
 **Built with**: TypeScript, React, Babylon.js, Three.js, Python, Blender
 
