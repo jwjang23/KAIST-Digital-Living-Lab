@@ -4,7 +4,7 @@ KAIST 대전 본원을 3D로 옮겨 캠퍼스를 둘러보고, 보행과 도시 
 
 **[홈페이지 열기](https://jwjang23.github.io/KAIST-UDL_DigitalLivingLab_2026/)**
 
-[![KAIST Digital Living Lab](campus.jpg)](https://jwjang23.github.io/KAIST-UDL_DigitalLivingLab_2026/)
+[![KAIST Digital Living Lab](first-page.jpg)](https://jwjang23.github.io/KAIST-UDL_DigitalLivingLab_2026/)
 
 - **[캠퍼스 투어](https://jwjang23.github.io/KAIST-UDL_DigitalLivingLab_2026/tour/)**: 실외 3D 캠퍼스를 걷거나 날면서 둘러보기
 - **[캠퍼스 맵](https://jwjang23.github.io/KAIST-UDL_DigitalLivingLab_2026/map/)**: 건물과 시설 찾기, 도보 길찾기
